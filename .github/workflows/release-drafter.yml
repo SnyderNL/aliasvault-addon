@@ -14,7 +14,7 @@ jobs:
   update_release_draft:
     runs-on: ubuntu-latest
     steps:
-      - uses: release-drafter/release-drafter@v7
+      - uses: release-drafter/release-drafter@v8
         with:
           # On pull_request events github.ref can be refs/pull/<n>/merge,
           # which is not a valid release target_commitish.
